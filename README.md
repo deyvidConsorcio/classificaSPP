@@ -1,4 +1,4 @@
-# Classificador de Documentos Rodoviários
+# Classificador de Documentos 
 
 Este projeto automatiza a classificação de documentos técnicos (PDF, Word e planilhas) relacionados a obras rodoviárias. O fluxo principal (`app.py`) percorre uma pasta de origem, extrai texto dos arquivos com OCR opcional e consulta múltiplas APIs de IA (Gemini, Groq e OpenRouter) até encontrar uma categoria adequada. O script de apoio (`falhas.py`) reprocessa itens que não foram classificados inicialmente, incluindo um fallback baseado em palavras-chave.
 
